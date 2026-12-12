@@ -1,0 +1,722 @@
+{
+  "Hunza Valley": {
+    "slug": "hunza-valley",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Hunza Valley city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 3
+    }
+  },
+  "Skardu": {
+    "slug": "skardu",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Skardu city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 4
+    }
+  },
+  "Murree": {
+    "slug": "murree",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Murree city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 5
+    }
+  },
+  "Swat": {
+    "slug": "swat",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Swat city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 6
+    }
+  },
+  "Naran": {
+    "slug": "naran",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Naran city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 7
+    }
+  },
+  "Islamabad": {
+    "slug": "islamabad",
+    "flight": {
+      "origin": "Lahore",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Islamabad city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 3
+    }
+  },
+  "Lahore": {
+    "slug": "lahore",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Lahore city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 4
+    }
+  },
+  "Karachi": {
+    "slug": "karachi",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Karachi city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 5
+    }
+  },
+  "Multan": {
+    "slug": "multan",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Multan city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 6
+    }
+  },
+  "Bahawalpur": {
+    "slug": "bahawalpur",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Bahawalpur city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 7
+    }
+  },
+  "Chitral": {
+    "slug": "chitral",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Chitral city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 3
+    }
+  },
+  "Gilgit": {
+    "slug": "gilgit",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Gilgit city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 4
+    }
+  },
+  "Peshawar": {
+    "slug": "peshawar",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Peshawar city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 5
+    }
+  },
+  "Quetta": {
+    "slug": "quetta",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Quetta city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 6
+    }
+  },
+  "Gwadar": {
+    "slug": "gwadar",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Gwadar city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 7
+    }
+  },
+  "Paris": {
+    "slug": "paris",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Paris city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 3
+    }
+  },
+  "Bali": {
+    "slug": "bali",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Bali city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 4
+    }
+  },
+  "Dubai": {
+    "slug": "dubai",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Dubai city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 5
+    }
+  },
+  "Interlaken": {
+    "slug": "interlaken",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Interlaken city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 6
+    }
+  },
+  "Maldives": {
+    "slug": "maldives",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Maldives city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 7
+    }
+  },
+  "Istanbul": {
+    "slug": "istanbul",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Istanbul city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 3
+    }
+  },
+  "Tokyo": {
+    "slug": "tokyo",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Tokyo city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 4
+    }
+  },
+  "Cape Town": {
+    "slug": "cape-town",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Cape Town city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 5
+    }
+  },
+  "Rome": {
+    "slug": "rome",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Rome city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 6
+    }
+  },
+  "London": {
+    "slug": "london",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "London city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 7
+    }
+  },
+  "Cairo": {
+    "slug": "cairo",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Cairo city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 3
+    }
+  },
+  "Bangkok": {
+    "slug": "bangkok",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Yaris",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Bangkok city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 4
+    }
+  },
+  "New York": {
+    "slug": "new-york",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Vista Air",
+      "schedule": "08:30",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Boutique",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Hyundai Elantra",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "New York city centre"
+    },
+    "tour": {
+      "style": "Guided sightseeing",
+      "duration": 5
+    }
+  },
+  "Sydney": {
+    "slug": "sydney",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Horizon Airways",
+      "schedule": "12:15",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "Resort",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Toyota Corolla",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Sydney city centre"
+    },
+    "tour": {
+      "style": "Nature escape",
+      "duration": 6
+    }
+  },
+  "Barcelona": {
+    "slug": "barcelona",
+    "flight": {
+      "origin": "Islamabad",
+      "airline": "Skyline Air",
+      "schedule": "17:45",
+      "baggage": "20 kg sample allowance"
+    },
+    "hotel": {
+      "hotelClass": "City hotel",
+      "amenities": "Wi-Fi · Breakfast · Air conditioning",
+      "occupancy": "2 guests per room"
+    },
+    "car": {
+      "model": "Honda Civic",
+      "transmission": "Automatic",
+      "seats": "4 passengers",
+      "pickup": "Barcelona city centre"
+    },
+    "tour": {
+      "style": "Cultural discovery",
+      "duration": 7
+    }
+  }
+}

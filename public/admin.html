@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ExploreVista | Admin dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="api.js" defer>
+</script>
+<script src="admin.js" defer>
+</script>
+</head>
+<body>
+<header class="header">
+<a class="brand" href="index.html">✈ Explore<span>Vista</span>
+</a>
+<div class="actions">
+<button id="theme" aria-label="Toggle theme">☾</button>
+<a href="index.html" class="button">View website</a>
+<button data-action="logout">Sign out</button>
+</div>
+</header>
+<main class="wrap admin-layout">
+<aside class="admin-tabs" id="adminTabs">
+</aside>
+<section class="admin-main">
+<div class="eyebrow">ADMINISTRATION</div>
+<h2 id="title">Dashboard</h2>
+<div id="adminContent">Checking access…</div>
+</section>
+</main>
+<dialog id="modal">
+<button class="close" data-action="close" aria-label="Close">×</button>
+<div id="modalBody">
+</div>
+</dialog>
+<div id="toast" role="status">
+</div>
+</body>
+</html>

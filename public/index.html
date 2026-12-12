@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ExploreVista travel booking semester project">
+<title>ExploreVista | Travel beyond ordinary</title>
+<link rel="stylesheet" href="style.css">
+<script src="api.js" defer>
+</script>
+<script src="app.js" defer>
+</script>
+</head>
+<body>
+<header class="header">
+<a href="#home" class="brand">✈ Explore<span>Vista</span>
+</a>
+<button id="menu" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav id="nav">
+<a href="#home">Home</a>
+<a href="#destinations">Destinations</a>
+<a href="#planner">Trip planner</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="actions">
+<button id="theme" aria-label="Toggle theme">☾</button>
+<a id="adminLink" class="button" href="admin.html" hidden>Admin</a>
+<button data-action="dashboard">My trips</button>
+<button class="primary" id="account" data-action="auth">Sign in</button>
+</div>
+</header>
+<main id="home">
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">YOUR WORLD. YOUR ADVENTURE.</div>
+<h1>Travel beyond<br>
+<em>the ordinary.</em>
+</h1>
+<p>Discover mountains, cities and coastlines. Find your next adventure with a flexible booking experience.</p>
+<a class="button primary" href="#destinations">Explore destinations ↗</a>
+</div>
+<div class="hero-note">30 destinations · 4 travel services · Endless possibilities</div>
+</section>
+<section class="search-panel wrap" aria-label="Search trips">
+<div id="tabs" class="tabs">
+</div>
+<form id="searchForm" class="search-fields">
+<label id="originField" hidden>From<select id="origin"><option value="">All departure cities</option></select></label>
+<label id="arrivalField" hidden>To<select id="arrival"><option value="">All arrival cities</option></select></label>
+<button type="button" id="swapCities" hidden aria-label="Swap departure and arrival cities">⇄ Swap</button>
+<label id="tripTypeField" hidden>Trip type<select id="tripType"><option value="round">Round trip</option><option value="one">One way</option></select></label>
+<label id="cabinField" hidden>Cabin class<select id="cabin"><option value="economy">Economy</option><option value="premium">Premium economy</option><option value="business">Business</option><option value="first">First class</option></select></label>
+<label id="queryField"><span id="queryLabel">Destination</span><input id="query" placeholder="Where would you like to go?">
+</label>
+<label><span id="startLabel">Departure date</span><input type="date" id="start" required>
+</label>
+<label id="endField"><span id="endLabel">Return date</span><input type="date" id="end" required>
+</label>
+<label><span id="guestLabel">Travellers</span><input id="guests" type="number" min="1" max="20" value="2" required>
+</label>
+<label id="unitField" hidden><span id="unitLabel">Rooms</span><input id="units" type="number" min="1" max="20" value="1"></label><button class="primary" type="submit" id="searchButton">Search tours →</button>
+</form>
+<small>Demo inventory and weekend pricing. Change dates to refresh availability and estimated totals. No live travel or payment provider is connected.</small>
+</section>
+<section id="destinations" class="wrap section">
+<div class="section-heading">
+<div>
+<div class="eyebrow">FIND YOUR HAPPY PLACE</div>
+<h2 id="catalogTitle">Where to next?</h2>
+<p class="muted" id="catalogSubtitle">Discover Pakistani and international destinations, curated for every kind of journey.</p>
+</div>
+<button data-action="wishlist">♡ My wishlist</button>
+</div>
+<div class="filters"><label><span id="featureLabel">Tour style</span><select id="feature"></select></label><label>Maximum base price (USD)<input id="maxPrice" type="number" min="1" placeholder="Any budget"></label>
+<label>Region<select id="region">
+<option value="">All regions</option>
+<option>Pakistan</option>
+<option>Asia</option>
+<option>Europe</option>
+<option>Middle East</option>
+<option>Africa</option>
+<option>Americas</option>
+<option>Oceania</option>
+</select>
+</label>
+<label>Sort by<select id="sort">
+<option value="recommended">Recommended</option>
+<option value="low">Total: low to high</option>
+<option value="high">Total: high to low</option>
+<option value="rating">Guest rating</option>
+</select>
+</label>
+<label class="check"><input type="checkbox" id="onlyAvailable"> Available only</label><button data-action="reset">Reset filters</button>
+</div>
+<p id="count" class="muted" aria-live="polite">Loading destinations…</p>
+<div id="cards" class="cards">
+</div>
+<div class="center">
+<button id="more" data-action="more" hidden>Show more destinations ↓</button>
+</div>
+</section>
+<section class="planner wrap" id="planner">
+<div>
+<div class="eyebrow">MAKE IT YOUR OWN</div>
+<h2>Somewhere else in mind?</h2>
+<p>Request any city or country, set your budget and travel dates, and send your custom trip request to our demo travel team.</p>
+<button class="primary" data-action="trip">Plan a custom trip →</button>
+</div>
+<img src="images/scenery.svg" alt="Illustrated mountain scenery">
+</section>
+<section class="wrap section" id="about">
+<div class="eyebrow">WHY EXPLOREVISTA</div>
+<h2>Travel with confidence.</h2>
+<div class="benefits">
+<article>
+<span>✦</span>
+<h3>Handpicked journeys</h3>
+<p>Explore domestic and international tour packages.</p>
+</article>
+<article>
+<span>⌂</span>
+<h3>Flexible stays</h3>
+<p>Compare sample rooms and date-based availability.</p>
+</article>
+<article>
+<span>◎</span>
+<h3>Transparent pricing</h3>
+<p>Get a server-calculated quote before you confirm.</p>
+</article>
+<article>
+<span>♡</span>
+<h3>Your adventures</h3>
+<p>Manage reservations, receipts and saved places.</p>
+</article>
+</div>
+</section>
+<section class="wrap section contact" id="contact">
+<div>
+<div class="eyebrow">WE ARE HERE TO HELP</div>
+<h2>Let's talk travel.</h2>
+<details>
+<summary>Are these real bookings?</summary>
+<p>No. The database and booking workflow are real software, but inventory and payments are simulated.</p>
+</details>
+<details>
+<summary>Can I request a new destination?</summary>
+<p>Yes. Use the custom trip planner for any destination.</p>
+</details>
+<details>
+<summary>How do I cancel?</summary>
+<p>Sign in, open My trips, and select Cancel booking.</p>
+</details>
+<details>
+<summary>How are prices calculated?</summary>
+<p>The server calculates the amount from the database price, quantity, option multiplier, coupon and 5% demonstration tax.</p>
+</details>
+</div>
+<form id="contactForm" class="panel">
+<h3>Send us a message</h3>
+<label>Name<input name="name" maxlength="80" required>
+</label>
+<label>Email<input name="email" type="email" required>
+</label>
+<label>Message<textarea name="message" maxlength="2000" rows="4" required>
+</textarea>
+</label>
+<button class="primary">Send message</button>
+<small>Messages are saved in SQLite for the administrator.</small>
+</form>
+</section>
+</main>
+<footer>
+<div class="brand">✈ ExploreVista</div>
+<p>Explore the world. Create memories.</p>
+<p>University semester project · Sample travel inventory · No real payments</p>
+</footer>
+<dialog id="modal">
+<button class="close" data-action="close" aria-label="Close">×</button>
+<div id="modalBody">
+</div>
+</dialog>
+<div id="toast" role="status">
+</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+const test=require('node:test');const assert=require('node:assert/strict');const {quote,available}=require('../lib/pricing');
+const today='2027-01-01';const input={start:'2027-01-04',end:'2027-01-06',travellers:2,units:1};
+const service=type=>({type,seedKey:'demo-'+type,priceCents:10000,capacity:2,duration:3});
+test('tour dates shift with departure and fixed duration',()=>{const a=quote(service('tour'),input,0,today);const b=quote(service('tour'),{...input,start:'2027-01-08'},0,today);assert.equal(a.end,'2027-01-07');assert.equal(b.end,'2027-01-11');assert.ok(b.totalCents>a.totalCents);});
+test('flight return date affects weekend fare and reserved seat dates',()=>{const a=quote(service('flight'),input,0,today);const b=quote(service('flight'),{...input,end:'2027-01-09'},0,today);assert.ok(b.totalCents>a.totalCents);assert.deepEqual(b.reservedDates,['2027-01-04','2027-01-09']);});
+for(const type of ['hotel','car'])test(type+' duration and quantities change total',()=>{const a=quote(service(type),input,0,today);const b=quote(service(type),{...input,end:'2027-01-09',units:2},0,today);assert.equal(a.days,2);assert.equal(b.days,5);assert.ok(b.totalCents>a.totalCents);});
+test('different dates can have different remaining inventory',()=>{const s={...service('hotel'),reserved:{'2027-01-04':2}};assert.equal(available(s,quote(s,input,0,today).reservedDates),0);assert.equal(available(s,quote(s,{...input,start:'2027-01-05'},0,today).reservedDates),2);});

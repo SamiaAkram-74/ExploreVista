@@ -1,0 +1,1 @@
+Bundled SVG files are original illustrative artwork for the ExploreVista educational project, not photographs or verified representations of specific properties, aircraft or car models. The service cards use the service image column. You can add licensed photographs and edit paths in the admin dashboard.
