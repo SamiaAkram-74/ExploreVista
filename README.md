@@ -1,8 +1,6 @@
-# Real photograph update
-
-Run `npm install`, `npm run setup`, then `npm start`. The original local images are bundled; `npm run photos` is optional. Internet is required for the photo import. The importer requests freely licensed raster images from Wikimedia Commons, using Wikipedia lead images or selected Commons files. Downloads are not bundled because network access was unavailable during packaging. Failed downloads retain the existing SVG placeholders. Photos are cached locally, and `public/images/photos/credits.json` records authors, licenses and source pages. Review source pages for accuracy, photographic origin and required attribution; sample airline and hotel images are illustrative, not actual inventory. Tours may reuse the corresponding destination image, cars reuse images of the same model, hotels and aircraft use category images. Run `npm run photos` again to retry missing files. Existing accounts and bookings are not deleted. If updating an existing installation, stop the server and back up the database before copying the new files.
-
 # ExploreVista — Full-stack travel and tourism booking system
+
+Deplpoyed Link: explorevista-production.up.railway.app
 
 ## Run on Windows
 
