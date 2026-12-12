@@ -1,6 +1,6 @@
 # ExploreVista — Full-stack travel and tourism booking system
 
-Deplpoyed Link: explorevista-production.up.railway.app
+Deplpoyed Link: https://explorevista-production.up.railway.app/
 
 ## Run on Windows
 
